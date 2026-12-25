@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AVENZO DIGITAL | Création de sites web</title>
+
+<meta name="description" content="AVENZO DIGITAL crée des sites web élégants et modernes pour les professionnels et les commerces.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    color: #d6b36a;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    text-align: center;
+    letter-spacing: 7px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #d6b36a;
+}
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+    radial-gradient(ellipse at center, #292013 0%, #080808 65%);
+}
+
+.label {
+    color: #d6b36a;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 8vw, 85px);
+    font-weight: normal;
+    letter-spacing: 5px;
+}
+
+.hero h1 span {
+    color: #d6b36a;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+    line-height: 1.9;
+    margin: 25px 0 35px;
+    font-size: 16px;
+}
+
+.button {
+    display: inline-block;
+    background: linear-gradient(135deg, #e6ca88, #b18a43);
+    color: #080808;
+    text-decoration: none;
+    padding: 17px 35px;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 25px #c5a15b55;
+}
+
+section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-label {
+    color: #d6b36a;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.intro {
+    color: #aaa;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: auto;
+}
+
+.services {
+    background: #101010;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.card {
+    padding: 40px 25px;
+    border: 1px solid #383027;
+    background: #141414;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: #d6b36a;
+    transform: translateY(-7px);
+}
+
+.icon {
+    color: #d6b36a;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.card p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.portfolio {
+    background: #080808;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.project {
+    min-height: 230px;
+    border: 1px solid #393027;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(145deg, #211b12, #101010);
+}
+
+.project h3 {
+    font-family: Georgia, serif;
+    color: #d6b36a;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.project p {
+    color: #999;
+    font-size: 13px;
+}
+
+.prices {
+    background: #101010;
+}
+
+.price-box {
+    border: 1px solid #b18a43;
+    padding: 45px 25px;
+    max-width: 450px;
+    margin: 45px auto 0;
+    background: #151515;
+}
+
+.price-box h3 {
+    color: #d6b36a;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.price-box p {
+    color: #aaa;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.contact {
+    background: radial-gradient(ellipse at center, #292013, #080808 70%);
+}
+
+.contact p {
+    color: #aaa;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #30291e;
+    color: #777;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer span {
+    color: #d6b36a;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 11px;
+    }
+
+    section {
+        padding: 75px 6%;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        AVENZO
+        <span>DIGITAL</span>
+    </div>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#realisations">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+    <div class="label">L'EXCELLENCE DIGITALE</div>
+
+    <h1>AVENZO <span>DIGITAL</span></h1>
+
+    <p>
+        Nous créons des expériences digitales élégantes
+        pour les entreprises qui souhaitent se démarquer.
+        Votre image mérite l'excellence.
+    </p>
+
+    <a href="#contact" class="button">
+        PARLONS DE VOTRE PROJET
+    </a>
+</section>
+
+<section>
+    <div class="section-label">NOTRE VISION</div>
+    <h2>Votre réussite, notre ambition.</h2>
+
+    <p class="intro">
+        Chez AVENZO DIGITAL, nous croyons que chaque entreprise
+        mérite un site Internet à son image.
+        Notre mission est de transformer vos idées en une
+        présence digitale élégante, moderne et professionnelle.
+    </p>
+</section>
+
+<section class="services" id="services">
+    <div class="section-label">NOTRE EXPERTISE</div>
+    <h2>Nos services</h2>
+
+    <p class="intro">
+        Des solutions digitales pensées pour valoriser votre activité.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">✦</div>
+            <h3>Sites Internet</h3>
+            <p>
+                Des sites modernes, élégants et adaptés
+                aux téléphones et ordinateurs.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">◇</div>
+            <h3>Design digital</h3>
+            <p>
+                Une identité visuelle soignée pour
+                mettre en valeur votre entreprise.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">↗</div>
+            <h3>Visibilité</h3>
+            <p>
+                Des sites structurés pour présenter
+                votre activité et faciliter votre visibilité.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="portfolio" id="realisations">
+    <div class="section-label">NOTRE SAVOIR-FAIRE</div>
+    <h2>Nos univers créatifs</h2>
+
+    <p class="intro">
+        Découvrez les univers que nous pouvons imaginer
+        pour les professionnels.
+    </p>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Maison Napoli</h3>
+            <p>Concept de restaurant italien</p>
+        </div>
+
+        <div class="project">
+            <h3>Le Prestige</h3>
+            <p>Concept de restaurant gastronomique</p>
+        </div>
+
+        <div class="project">
+            <h3>Urban Pizza</h3>
+            <p>Concept de pizzeria moderne</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="prices" id="tarifs">
+    <div class="section-label">NOS OFFRES</div>
+    <h2>Une solution adaptée à vos ambitions</h2>
+
+    <div class="price-box">
+        <h3>Création sur mesure</h3>
+        <p>
+            Site vitrine professionnel<br>
+            Design personnalisé<br>
+            Adaptation mobile<br>
+            Présentation de vos services<br>
+            Accompagnement personnalisé
+        </p>
+        <br>
+        <a href="#contact" class="button">
+            DEMANDER UN DEVIS
+        </a>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-label">CONTACT</div>
+
+    <h2>Votre prochain projet commence ici.</h2>
+
+    <p>
+        Vous avez une idée, une entreprise ou un projet ?
+        Parlons ensemble de votre future présence digitale.
+    </p>
+
+    <a href="mailto:" class="button">
+        CONTACTEZ-NOUS
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <div class="logo">AVENZO <span>DIGITAL</span></div>
+
+    <p>
+        L'excellence digitale au service de votre image.
+    </p>
+
+    <p>© 2026 <span>AVENZO DIGITAL</span> — Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
